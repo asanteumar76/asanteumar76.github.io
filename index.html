@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASEDA FOODS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     
+    <div class="container">
+        <nav class="navbar">
+            <h2 class="logo">ASEDA FOOD BAR</h2>
+
+            <ul class="nav-links">
+                <li><a href="#menu">HOME</a></li>
+                <li><a href="#menu">MENU</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+     <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Aseda restaurant and bar</h1>
+
+                <p>
+                    Enjoy delicious meals made with fresh ingredients and selved with  love
+                </p>
+                <a href="#menu" class="hero-button">
+                    view our Menu
+                </a>
+            </div>
+            
+        </section>    
+        <section id="menu">
+            <h2>Our Menu:</h2>
+            <p>Check out our delicious offerings!</p>
+            <div class="menu-filters">
+                <button id="starters-filter">starter</button>
+                  
+                <button id="local-filter">Local</button>
+                <button id="continental-filter">Continental</button>
+            </div>
+            
+        <div class="menu-container"> 
+        <div class="menu-card starters">
+                <div class="menu-item">
+
+                <h3>Starters</h3>
+                <p>chicken wings with fries!</p>
+                <p>spring samaosas and pies with soft drinks</p>
+                <p>kelewele and plantain chips</p>
+
+                </div>  
+            
+        </div>
+        <div class="menu-card local">
+             <div class="menu-item">
+
+                <h3>Local</h3>
+                <p>Jollof rice with chicken and salad</p>
+                <p>Fried rice with chicken and salad</p>
+                <p>Banku with tilapia and pepper sauce</p>
+                <p>Fufu with light soup and goat meat</p>
+                <p>waakye with fish and shito</p>
+             </div>
+
+        </div>
+        <div class="menu-card continental">
+            <div class="menu-item">
+                <h3>Mains Continental</h3>
+                <p>Spaghetti with chicken and salad</p>
+                <p>Pizza with chicken and salad</p>
+                <p>Chicken burger with fries</p>
+                <p>loaded fries</p>
+
+            </div>
+        </div>
+            
+        </div>   
+        </section>
+        <section id="about">
+            <h2>About Us</h2>
+            
+        <div class="about-container">
+
+            <div class="about-story">
+
+                <h3>Our Story</h3>
+                <p>Aseda restaurant and bar was founded in 2020 with the goal of providing delicious meals made with fresh ingredients and served with love. We believe that food is not just about sustenance, but also about creating memorable experiences for our customers.</p>
+            </div>
+        <div class="about-image">
+            <img src="images/cutlary.jpg" alt="Aseda restaurant and bar">
+        </div>
+        <div class="about-image2">
+            <img src="images/drinks.jpg" alt="Aseda restaurant and bar">
+        </div>
+            <div class="about-values">
+                <h3>Our Values</h3>
+                <p>We are committed to using only the freshest ingredients in our dishes, supporting local farmers and suppliers, and providing exceptional customer service. We believe in creating a welcoming and inclusive environment for all of our customers.</p>
+            </div> 
+            
+    
+        </div>
+        </section>
+        <section id="contact">
+                <h2>Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                <p>Have questions or feedback? Reach out to us!</p>
+                <p>Location: Obuasi, Ghana</p>
+                <p>Phone: <a href="tel:+2330578538238">call us</a></p>
+                </div>
+            </div>
+            <div class="message-container">
+                <h3>
+                    <a href="#"id="toggle-form">SEND A MESSAGE</a>
+                </h3>
+            </div>
+            <form id="message-form" class="hidden-form">
+            <div class="form-group">   
+                <label for="name">name</label>
+                <input type="text" id="name" name="name" required>
+             </div> 
+              <div class="form-group">
+                <label for="email">email</label>
+                <input type="email" id="email" name="email" required>
+              </div>  
+              
+                <label for="message">message</label>
+                <textarea id="message" name="message" required></textarea>
+               
+                <button type="submit">Send message</button>
+            </form>
+            </div>
+        </div>
+        </section>
+       
+
+        
+    </div>
+<script>
+    const messageLink = document.getElementById("toggle-form");
+    const messageForm = document.getElementById("message-form");
+    
+    messageLink.addEventListener("click", function(event) {
+        event.preventDefault();
+        messageForm.classList.toggle("hidden-form");
+    });
+    const startersButton = document.getElementById("starters-filter");
+    const startersCard = document.querySelector(".starters");
+    startersButton.addEventListener("click", function(){
+        startersCard.style.display = "block";
+    })
+    const localButton = document.getElementById("local-filter");
+    const localCard = document.querySelector(".local");
+
+    localButton.addEventListener("click", function(){
+        localCard.style.display = "block";
+    })
+    const continentalButton = document.getElementById("continental-filter");
+    const continentalCard = document.querySelector(".continental");
+
+    continentalButton.addEventListener("click", function(){
+        continentalCard.style.display = "block";
+    });
+
+</script>
+<footer>
+    <p>&copy; 2026 aseda food bar. All rights reserved</p>
+</footer>
+</body>
+</html>
